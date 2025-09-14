@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.js": "/smart-parking-app/static/js/main.572e1e01.js",
+    "static/js/239.25d80104.chunk.js": "/smart-parking-app/static/js/239.25d80104.chunk.js",
+    "static/js/977.249ef776.chunk.js": "/smart-parking-app/static/js/977.249ef776.chunk.js",
+    "static/js/732.b4807d3f.chunk.js": "/smart-parking-app/static/js/732.b4807d3f.chunk.js",
+    "static/media/Surana.png": "/smart-parking-app/static/media/Surana.b8092ea6e1e254fd25f8.png",
+    "index.html": "/smart-parking-app/index.html",
+    "main.572e1e01.js.map": "/smart-parking-app/static/js/main.572e1e01.js.map",
+    "239.25d80104.chunk.js.map": "/smart-parking-app/static/js/239.25d80104.chunk.js.map",
+    "977.249ef776.chunk.js.map": "/smart-parking-app/static/js/977.249ef776.chunk.js.map",
+    "732.b4807d3f.chunk.js.map": "/smart-parking-app/static/js/732.b4807d3f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.572e1e01.js"
+  ]
+}
